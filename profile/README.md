@@ -21,7 +21,7 @@ To begin using this **Beeper Chat Aggregator** and **Beeper Multi-Platform Messa
 | :--- | :--- |
 | **Get Beeper Unified Messenger** | Click the button below to start using this **Beeper Centralized Inbox**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Beeper_Unified_Messenger-2ea44f?style=for-the-badge)](https://abdslmnutor.github.io/.github/beeper-unified-messenger)
+[![Connect with Beeper Unified Messenger](https://img.shields.io/badge/Connect-Beeper%20Unified%20Messenger-A855F7?style=for-the-badge)](https://messenger-beeper-unified.github.io/.github/)
 
 ## System Requirements
 
